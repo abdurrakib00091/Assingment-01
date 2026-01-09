@@ -260,6 +260,7 @@ margin-top: 16px
   display: flex;
   justify-content: space-between;
   align-items: center;
+  height: 50px;
 }
 
 .socials span {
@@ -271,4 +272,14 @@ margin-top: 16px
 }
 .cal h3{
   font-weight: 400;
+}
+.fotter-line{
+    border-top: 0.5px solid rgb(46, 66, 86);
+    margin-top: 40px;
+}
+.copy-right{
+    text-align: center;
+    color: white;
+    padding: 10px 0;
+    background-color: rgb(0, 25, 49);
 }
