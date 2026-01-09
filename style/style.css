@@ -1,0 +1,274 @@
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: var(--dark);
+  background: white;
+  line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+
+}
+
+/* baner section*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: white;
+  color:black;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--gray);
+  font-weight: 500;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-primary {
+  background:rgb(70, 145, 101);
+  color:white;
+  background-image: url(../assets/ArrowRight.png) no-repeat center;
+ 
+}
+
+.btn-outline {
+  border: 2px solid #e2e8f0;
+  color: white;
+}
+.btn:hover{
+    background-color: rgb(46, 204, 113);
+    color: white;
+    
+}
+
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: #ffffff;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2f855a;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #38a169;
+  border-radius: 50%;
+  position: relative;
+}
+
+.status-dot::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  background: rgba(56, 161, 105, 0.25);
+  border-radius: 50%;
+}
+
+
+
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: url(../assets/hero-bg.png) no-repeat;
+}
+
+.hero span {
+  color:rgb(48, 171, 100);
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin: 20px 0;
+  color: white;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #cbd5f5;
+}
+
+.hero-actions {
+  margin-top: 30px;
+}
+
+.hero-actions .btn {
+  margin: 10px;
+}
+
+.badge {
+  background: white;
+  color:rgb(63, 141, 95);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+/* note section*/
+h2 {
+  font-size: 48px;
+}
+.problems {
+  padding: 100px 80px;
+  text-align: center;
+  
+}
+
+.subtitle {
+  color: rgb(127, 142, 154);
+  margin: 10px 0 50px;
+  font-size: 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  border: #38a169;
+}
+
+.card {
+  padding: 30px;
+  background-color: rgb(247, 246, 242);
+ 
+  
+}
+
+.card .icon {
+    font-size: 500px;
+    width: 60px;
+    height: 60px;
+  border-radius: 50%;
+  background-color: rgb(249, 85, 85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+/* Second brain section */
+.solution {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 100px 80px;
+  align-items: center;
+  gap: 60px;
+}
+
+.label {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgb(89, 157, 118);
+}
+.solution ul {
+  margin-top: 20px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;  
+   
+}
+.list-items-span {
+  color: black;
+  background-image: url(../assets/CheckCircle.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  padding-left: 30px;
+}
+
+.solution li {
+  margin-bottom: 10px;
+    font-size: 18px;
+
+}
+
+.solution-graphic {
+  font-size: 120px;
+  text-align: center;
+}
+.solution-text h2{
+width: 600px;
+
+}
+  
+
+/*<!-- Early access section -->
+*/
+.cta {
+max-width: 1280px;
+height: 506px;
+}
+  
+
+
+.cta p {
+  margin: 10px 0 20px;
+  color: var(--gray);
+
+}
+.cta-content{
+  background-color: rgb(247, 246, 242);
+  width: 940px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 80px 40px 80px 40px;
+  margin-left: 123px;
+  border-radius: 10px;
+}
+.c-small{
+font-size: 16px;
+font-weight: 400;
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+margin-top: 16px
+}
+    
+/* FOOTER */
+.footer {
+  background: rgb(0, 25, 49);
+  color: white;
+  padding: 30px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.socials span {
+  margin-left: 10px;
+  cursor: pointer;
+}
+.cal ul li{
+  list-style: none;
+}
+.cal h3{
+  font-weight: 400;
+}
